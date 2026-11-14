@@ -1,0 +1,9 @@
+/* Fallback when JavaScript is disabled: show all content */
+.reveal,.hslide .chip,.hslide .hero-copy p,.hslide .hero-cta,.hslide .hero-visual{opacity:1!important}
+.line>span{transform:none!important}
+.hslide:not(.active){display:none}
+.h-arrow,.h-dots,.cursor,.cursor-dot{display:none}
+.icon svg{stroke-dashoffset:0!important}
+.step-img img{transform:none!important}
+.tile-over{transform:none!important}.tile-over .btn{opacity:1!important}
+#threadFill{transform:scaleY(1)!important}
