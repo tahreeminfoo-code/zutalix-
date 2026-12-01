@@ -1,0 +1,21 @@
+/* SEO content styles (about text, FAQ, link pills). Used by index.html and product pages. */
+.seo-sec .seo-about{max-width:1300px;margin:auto}
+.seo-sec .seo-about h2{font-weight:600;margin-bottom:24px}
+.seo-sec .seo-about h2 em{font-family:var(--serif);font-weight:400;color:var(--gold-d)}
+.seo-about p,.prose p{max-width:860px;margin-bottom:18px;font-size:1.08rem}
+.prose{max-width:1300px;margin:auto}
+.prose h3{font-size:1.4rem;margin:28px 0 10px;font-weight:600}
+.prose ul{max-width:860px;margin:0 0 18px 1.2em;font-size:1.08rem}
+.prose li{margin-bottom:8px}
+.seo-links{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.seo-links a{border:1.5px solid var(--navy);border-radius:999px;padding:10px 22px;font-weight:500;transition:background .3s,color .3s}
+.seo-links a:hover{background:var(--navy);color:var(--cream)}
+.faq{max-width:900px;margin:56px auto 0}
+.faq-title{font-size:clamp(1.6rem,3vw,2.2rem);font-weight:600;margin-bottom:18px}
+.faq-item{border-bottom:1px solid rgba(33,45,74,.18)}
+.faq-item summary{cursor:pointer;font-weight:600;font-size:1.1rem;padding:18px 40px 18px 0;position:relative;list-style:none}
+.faq-item summary::-webkit-details-marker{display:none}
+.faq-item summary::after{content:"+";position:absolute;right:6px;top:50%;transform:translateY(-50%);font-size:1.6rem;color:var(--gold-d);transition:transform .3s}
+.faq-item[open] summary::after{transform:translateY(-50%) rotate(45deg)}
+.faq-item summary:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+.faq-item p{padding:0 0 20px;max-width:760px}
